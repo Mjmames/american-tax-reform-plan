@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The American Tax Reform & Fiscal Responsibility Plan: a proposed framework for tax relief, economic growth, and national debt reduction.">
+  <title>The American Tax Reform & Fiscal Responsibility Plan</title>
+  <style>
+    :root {
+      --ink: #17212b;
+      --muted: #5d6874;
+      --paper: #ffffff;
+      --wash: #f3f5f7;
+      --line: #dce2e8;
+      --navy: #142b45;
+      --blue: #315d83;
+      --gold: #b58b45;
+      --soft-blue: #edf3f8;
+      --max: 940px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--wash);
+      color: var(--ink);
+      font: 16px/1.7 Georgia, "Times New Roman", serif;
+    }
+    a { color: var(--blue); }
+    .topbar {
+      background: var(--navy);
+      color: white;
+      padding: 12px 20px;
+      font: 600 12px/1.4 system-ui, sans-serif;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    .topbar-inner, main, footer { max-width: var(--max); margin: 0 auto; }
+    .hero {
+      color: white;
+      background: linear-gradient(135deg, #10243a, #234968 72%, #315d83);
+      padding: 76px 28px 68px;
+      border-bottom: 5px solid var(--gold);
+    }
+    .hero-inner { max-width: var(--max); margin: 0 auto; }
+    .eyebrow {
+      color: #e4c58e;
+      font: 700 12px/1.4 system-ui, sans-serif;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+    h1 {
+      max-width: 780px;
+      margin: 18px 0;
+      font: 700 clamp(2.3rem, 6vw, 4.5rem)/1.04 system-ui, sans-serif;
+      letter-spacing: -.045em;
+    }
+    .subtitle {
+      max-width: 680px;
+      color: #e2eaf1;
+      font: 400 clamp(1.05rem, 2vw, 1.25rem)/1.6 system-ui, sans-serif;
+    }
+    .hero-meta {
+      margin-top: 32px;
+      color: #d2dce5;
+      font: 600 12px/1.5 system-ui, sans-serif;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+    }
+    main {
+      background: var(--paper);
+      padding: 42px clamp(22px, 6vw, 68px) 64px;
+      box-shadow: 0 8px 32px rgba(20,43,69,.07);
+    }
+    .notice {
+      padding: 18px 20px;
+      margin: 0 0 38px;
+      background: var(--soft-blue);
+      border-left: 4px solid var(--gold);
+      color: #33485b;
+      font: 14px/1.65 system-ui, sans-serif;
+    }
+    h2 {
+      margin: 54px 0 16px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+      color: var(--navy);
+      font: 750 clamp(1.45rem, 3vw, 1.9rem)/1.25 system-ui, sans-serif;
+      letter-spacing: -.025em;
+    }
+    h2:first-of-type { margin-top: 0; border-top: 0; padding-top: 0; }
+    h3 {
+      margin: 28px 0 8px;
+      color: #203d58;
+      font: 700 1.12rem/1.35 system-ui, sans-serif;
+    }
+    p { margin: 10px 0 16px; }
+    ul, ol { padding-left: 24px; margin: 8px 0 20px; }
+    li { margin: 5px 0; }
+    .lead {
+      font-size: 1.13rem;
+      color: #354555;
+    }
+    .principles {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin: 24px 0;
+    }
+    .principle {
+      background: #f7f9fb;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 15px 16px;
+      font: 600 14px/1.5 system-ui, sans-serif;
+    }
+    .principle strong {
+      display: block;
+      color: var(--blue);
+      font-size: 11px;
+      letter-spacing: .1em;
+      margin-bottom: 5px;
+      text-transform: uppercase;
+    }
+    .phase {
+      border-left: 3px solid var(--gold);
+      padding: 2px 0 3px 18px;
+      margin: 18px 0;
+    }
+    .phase h3 { margin-top: 0; }
+    .closing {
+      margin-top: 42px;
+      padding: 28px;
+      background: var(--navy);
+      border-radius: 8px;
+      color: white;
+    }
+    .closing h2 {
+      border: 0;
+      padding: 0;
+      margin: 0 0 14px;
+      color: white;
+    }
+    .closing p { color: #e3ebf2; }
+    .closing strong { color: #f0d29c; }
+    .disclaimer {
+      margin-top: 30px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font: 13px/1.65 system-ui, sans-serif;
+    }
+    footer {
+      padding: 24px 22px 40px;
+      color: var(--muted);
+      text-align: center;
+      font: 12px/1.6 system-ui, sans-serif;
+    }
+    .actions {
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+      max-width: var(--max);
+      margin: 16px auto;
+      padding: 0 18px;
+    }
+    button {
+      appearance: none;
+      border: 1px solid #c7d1db;
+      background: white;
+      color: var(--navy);
+      border-radius: 6px;
+      padding: 10px 14px;
+      cursor: pointer;
+      font: 650 13px system-ui, sans-serif;
+    }
+    button:hover { background: var(--soft-blue); }
+    @media (max-width: 620px) {
+      .hero { padding: 54px 22px 48px; }
+      main { padding-top: 30px; }
+      .principles { grid-template-columns: 1fr; }
+      .actions { justify-content: center; }
+    }
+    @media print {
+      body { background: white; }
+      .topbar, .actions, footer { display: none; }
+      .hero { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+      main { box-shadow: none; padding: 24px 0; }
+      h2 { break-after: avoid; }
+      li, .phase { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="topbar-inner">A proposed national policy framework</div></div>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="eyebrow">Tax relief · Economic growth · Fiscal responsibility</div>
+      <h1>The American Tax Reform & Fiscal Responsibility Plan</h1>
+      <div class="subtitle">A proposed framework for reducing individual federal income taxes, protecting Social Security and Medicare, improving government accountability, and reducing the national deficit.</div>
+      <div class="hero-meta">Policy proposal · December 2026</div>
+    </div>
+  </header>
+
+  <div class="actions">
+    <button onclick="window.print()">Print / Save as PDF</button>
+    <button onclick="navigator.clipboard?.writeText(window.location.href).then(()=>this.textContent='Link copied').catch(()=>this.textContent='Copy unavailable')">Copy page link</button>
+  </div>
+
+  <main>
+    <div class="notice"><strong>Important:</strong> This is a proposed policy framework, not enacted legislation or an independently scored federal budget. Final tax rates, revenue estimates, distributional effects, and ten-year deficit projections require independent analysis by the Congressional Budget Office, Joint Committee on Taxation, Treasury, and relevant program actuaries.</div>
+
+    <h2>Executive Summary</h2>
+    <p class="lead">The American Tax Reform & Fiscal Responsibility Plan proposes a fundamental restructuring of the federal tax and spending system.</p>
+    <p>Its central objective is to allow Americans to retain more of the money they earn, protect Social Security and Medicare, improve government efficiency, reduce federal borrowing, and establish a more sustainable long-term financial foundation for the United States.</p>
+    <p>The proposal replaces federal individual income taxation with an alternative revenue system, preserves dedicated Social Security and Medicare contributions, protects essential purchases from a national consumption tax, reforms corporate taxation, and introduces a comprehensive federal spending and debt-reduction initiative.</p>
+    <p>Tax relief must be accompanied by responsible fiscal management. Individual income taxes would therefore be phased out only as replacement revenue becomes operational and independently verified.</p>
+
+    <div class="principles">
+      <div class="principle"><strong>Principle 01</strong>Let Americans keep more of what they earn.</div>
+      <div class="principle"><strong>Principle 02</strong>Protect Social Security and Medicare.</div>
+      <div class="principle"><strong>Principle 03</strong>Shield essential household purchases.</div>
+      <div class="principle"><strong>Principle 04</strong>Reduce waste and federal borrowing.</div>
+    </div>
+
+    <h2>Pillar I — Federal Income Tax Reform</h2>
+    <h3>1. Eliminate federal individual income taxes</h3>
+    <p>The proposal would eliminate federal individual income taxation on:</p>
+    <ul>
+      <li>Wages and salaries.</li>
+      <li>Self-employment income.</li>
+      <li>Individual investment income.</li>
+      <li>Dividends and interest income.</li>
+      <li>Capital gains.</li>
+      <li>Other income currently subject to individual federal income taxation.</li>
+    </ul>
+    <p>Corporate income taxes would remain in place, subject to reform. Estate taxes, excise taxes, and other separate federal taxes would also remain subject to their own legislative review. State and local taxation would not automatically be affected.</p>
+
+    <h3>2. Preserve Social Security and Medicare contributions</h3>
+    <p>Eliminating individual income taxes would not eliminate dedicated payroll contributions. The existing Social Security and Medicare payroll tax systems would remain operational.</p>
+    <ul>
+      <li>Preserve existing employee and employer Social Security contributions.</li>
+      <li>Preserve Medicare payroll contributions, including applicable additional contributions on higher earnings.</li>
+      <li>Gradually expand the Social Security taxable wage base to include more high earnings.</li>
+      <li>Protect benefits already earned.</li>
+      <li>Establish stronger financial oversight of both programs.</li>
+    </ul>
+    <p>Any expansion of contributions would be evaluated through actuarial analysis, including its effect on future benefit calculations and long-term solvency.</p>
+
+    <h3>3. Protect essential purchases</h3>
+    <p>A replacement national consumption tax would include protections for essential goods and services, potentially including:</p>
+    <ul>
+      <li>Basic groceries.</li>
+      <li>Prescription medications.</li>
+      <li>Essential healthcare services.</li>
+      <li>Basic household necessities.</li>
+      <li>Essential utilities.</li>
+    </ul>
+    <p>A household consumption rebate would help offset taxes paid by lower-income households. The rebate would be adjusted according to household size and inflation. The final tax rate would be set only after independent analysis of the taxable spending base, exemptions, administrative costs, and behavioral changes.</p>
+
+    <h2>Pillar II — Revenue Replacement</h2>
+    <h3>4. Establish alternative federal revenue sources</h3>
+    <p>The federal government would transition away from individual income taxation toward a diversified revenue structure.</p>
+    <h3>National consumption taxation</h3>
+    <p>A carefully designed national consumption tax would replace a substantial portion of the revenue previously generated through individual income taxes. Essential purchases would be protected, and household rebates would help address distributional effects.</p>
+    <h3>Corporate tax reform</h3>
+    <ul>
+      <li>Close unjustified corporate tax loopholes.</li>
+      <li>Address artificial offshore profit shifting.</li>
+      <li>Review excessive tax subsidies.</li>
+      <li>Improve corporate reporting requirements.</li>
+      <li>Enforce existing corporate tax obligations.</li>
+    </ul>
+    <h3>Financial transaction taxation</h3>
+    <p>Evaluate a modest tax on selected financial transactions, with safeguards for ordinary retirement accounts and long-term household investments. Its rate and scope would be determined through economic analysis.</p>
+    <h3>Natural resource royalties</h3>
+    <p>Review federal natural resource leasing arrangements to ensure taxpayers receive appropriate compensation from commercial extraction of publicly owned resources.</p>
+    <h3>Tax compliance and federal fees</h3>
+    <p>Improve enforcement against deliberate tax evasion and review selected federal fees and excise taxes while avoiding unnecessary burdens on essential services. Revenue would not be counted as guaranteed until collection is demonstrated.</p>
+
+    <h2>Pillar III — Social Security and Medicare Protection</h2>
+    <h3>5. Social Security</h3>
+    <p>Social Security would remain a dedicated national retirement and disability insurance program. Proposed reforms include preserving earned benefits, maintaining dedicated payroll contributions, expanding the contribution base for high earners, conducting regular actuarial assessments, and publishing transparent trust-fund reporting.</p>
+    <h3>6. Medicare</h3>
+    <p>Medicare Parts A, B, and D would remain protected. Proposed reforms include maintaining Medicare payroll contributions, using replacement general federal revenue to support Parts B and D, improving prescription drug purchasing arrangements, reducing improper payments, improving billing transparency, and strengthening oversight of Medicare Advantage payments.</p>
+    <p>Medically necessary care and access to healthcare would remain protected.</p>
+
+    <h2>Pillar IV — Federal Spending Reform</h2>
+    <h3>7. Government efficiency and accountability</h3>
+    <p>A government-wide fiscal accountability initiative would review federal spending and identify unnecessary expenditures.</p>
+    <ul>
+      <li>Review major government contracts and excessive consulting arrangements.</li>
+      <li>Improve competitive bidding and contract performance requirements.</li>
+      <li>Recover confirmed improper payments where legally possible.</li>
+      <li>Consolidate genuinely duplicative administrative functions.</li>
+      <li>Review underutilized government properties.</li>
+      <li>Reduce unnecessary travel and modernize inefficient technology systems.</li>
+      <li>Publish agency financial performance and corrective-action reports.</li>
+    </ul>
+    <p>An independent review process would verify actual savings before they are incorporated into the federal budget.</p>
+
+    <h3>8. Healthcare spending efficiency</h3>
+    <p>Healthcare cost reductions would focus on payment accuracy and system efficiency rather than eliminating essential benefits. Measures would include improved prescription drug purchasing, reduced improper Medicare and Medicaid payments, review of excessive provider reimbursements, billing transparency, fraud prevention, and reduced administrative duplication.</p>
+
+    <h3>9. Defense procurement accountability</h3>
+    <p>National defense and military readiness would remain essential federal responsibilities. Procurement reforms would review programs with repeated cost overruns, strengthen contract performance requirements, improve competitive procurement, evaluate unnecessary duplication, and improve maintenance and logistics efficiency—without compromising national security.</p>
+
+    <h2>Pillar V — National Debt Reduction</h2>
+    <h3>10. Establish a ten-year fiscal responsibility framework</h3>
+    <p>The federal government would establish measurable annual deficit-reduction targets. The framework would seek to reduce annual deficits, slow the growth of publicly held federal debt relative to GDP, reduce unnecessary borrowing, and control the growth of interest expenses over time.</p>
+    <ul>
+      <li>Require credible financing for new permanent spending commitments.</li>
+      <li>Require major tax reductions to include replacement revenue.</li>
+      <li>Publish annual independent fiscal assessments.</li>
+      <li>Preserve flexibility during recessions, national emergencies, and extraordinary economic circumstances.</li>
+    </ul>
+    <p>The proposal would prioritize achieving primary budget balance—where revenues cover spending excluding interest on existing debt—before moving toward an overall balanced budget.</p>
+
+    <h3>11. Economic growth as a revenue strategy</h3>
+    <p>Long-term deficit reduction should not depend exclusively on expenditure reductions. The proposal would encourage domestic manufacturing, infrastructure investment, American energy production, scientific research, technology development, workforce development, small-business formation, increased labor-force participation, and stronger domestic supply chains.</p>
+    <p>Economic growth would supplement, rather than replace, responsible budget management. Projected growth would not be counted as guaranteed revenue before it materializes.</p>
+
+    <h2>Pillar VI — Implementation</h2>
+    <h3>12. Five-year transition</h3>
+    <div class="phase">
+      <h3>Year One — Legislative and financial preparation</h3>
+      <ul>
+        <li>Introduce comprehensive tax reform legislation.</li>
+        <li>Commission independent revenue estimates.</li>
+        <li>Define the protected consumption tax base and household rebates.</li>
+        <li>Complete Social Security and Medicare actuarial assessments.</li>
+        <li>Begin federal spending audits.</li>
+      </ul>
+    </div>
+    <div class="phase">
+      <h3>Year Two — Revenue infrastructure</h3>
+      <ul>
+        <li>Establish consumption tax collection systems.</li>
+        <li>Implement corporate tax reforms.</li>
+        <li>Begin procurement reforms.</li>
+        <li>Introduce Social Security financing legislation.</li>
+        <li>Establish fiscal reporting requirements.</li>
+      </ul>
+    </div>
+    <div class="phase">
+      <h3>Year Three — Initial tax reductions</h3>
+      <ul>
+        <li>Begin phased individual income tax reductions.</li>
+        <li>Introduce the replacement consumption tax.</li>
+        <li>Activate household rebates.</li>
+        <li>Measure effects on prices, wages, and purchasing power.</li>
+      </ul>
+    </div>
+    <div class="phase">
+      <h3>Year Four — Expanded reform</h3>
+      <ul>
+        <li>Continue income tax reductions.</li>
+        <li>Expand revenue enforcement.</li>
+        <li>Implement spending reforms.</li>
+        <li>Review Social Security and Medicare financing.</li>
+        <li>Publish an independent fiscal progress report.</li>
+      </ul>
+    </div>
+    <div class="phase">
+      <h3>Year Five — Full implementation</h3>
+      <ul>
+        <li>Complete elimination of federal individual income taxes.</li>
+        <li>Maintain dedicated payroll contributions.</li>
+        <li>Fully implement replacement revenue sources.</li>
+        <li>Establish permanent fiscal accountability requirements.</li>
+      </ul>
+    </div>
+    <p>Each phase would require demonstrated replacement revenue and protection of essential federal obligations.</p>
+
+    <h2>Pillar VII — Financial Transparency</h2>
+    <h3>13. Independent fiscal oversight</h3>
+    <p>A permanent independent fiscal oversight process would monitor federal revenue, spending, national debt, interest payments, Social Security and Medicare financing, taxpayer savings, government contract performance, and actual versus projected savings.</p>
+    <p>Annual public reports would show whether the reform is meeting its financial objectives. Projected savings would not be presented as money already collected.</p>
+
+    <h3>14. Fiscal safeguards</h3>
+    <ul>
+      <li>No elimination of income tax without verified replacement revenue.</li>
+      <li>No diversion of dedicated Social Security contributions to unrelated spending.</li>
+      <li>No reduction of earned retirement benefits through the transition.</li>
+      <li>No unfunded permanent tax reductions.</li>
+      <li>No arbitrary cuts to essential healthcare.</li>
+      <li>No automatic reductions to national security capabilities.</li>
+      <li>No reliance on additional borrowing to finance permanent tax relief.</li>
+    </ul>
+
+    <h2>Expected Outcomes</h2>
+    <h3>For American workers</h3>
+    <ul>
+      <li>Eliminate federal individual income taxes.</li>
+      <li>Increase control over earned wages.</li>
+      <li>Preserve Social Security and Medicare contributions.</li>
+      <li>Protect essential household purchases.</li>
+    </ul>
+    <h3>For American businesses</h3>
+    <ul>
+      <li>Improve tax-system simplicity.</li>
+      <li>Reduce unnecessary administrative burdens.</li>
+      <li>Encourage domestic investment and production.</li>
+      <li>Improve the competitive environment for American businesses.</li>
+    </ul>
+    <h3>For retirees</h3>
+    <ul>
+      <li>Protect earned retirement benefits.</li>
+      <li>Maintain Medicare.</li>
+      <li>Improve long-term program financing.</li>
+    </ul>
+    <h3>For taxpayers and the federal government</h3>
+    <ul>
+      <li>Improve government spending transparency.</li>
+      <li>Reduce unnecessary expenditures.</li>
+      <li>Strengthen financial accountability.</li>
+      <li>Replace individual income tax revenue.</li>
+      <li>Improve revenue diversification.</li>
+      <li>Slow debt accumulation and establish a sustainable long-term fiscal framework.</li>
+    </ul>
+
+    <div class="closing">
+      <h2>Conclusion</h2>
+      <p>The American Tax Reform & Fiscal Responsibility Plan proposes a different relationship between the American taxpayer and the federal government.</p>
+      <p>Its central principle is that Americans should be able to earn, save, invest, and build financial security without federal individual income taxation, while continuing to support the essential social insurance programs that protect them throughout their lives.</p>
+      <p>Government must also demonstrate that it can manage public money responsibly.</p>
+      <p>Reducing taxes without replacing revenue is not fiscal responsibility. Cutting essential services without addressing the underlying financial problems is not meaningful reform.</p>
+      <p>A sustainable solution requires both sides of the equation: <strong>a tax system that gives Americans greater financial freedom and a government that operates within a responsible long-term financial framework.</strong></p>
+      <p><strong>The ultimate goal is a stronger economy, protected retirement and healthcare programs, greater household financial independence, and a more sustainable national budget.</strong></p>
+    </div>
+
+    <div class="disclaimer">
+      <strong>Policy and fiscal disclaimer:</strong> This document is a proposed policy framework, not enacted legislation or an independently scored federal budget. Final tax rates, revenue estimates, distributional effects, and ten-year deficit projections require independent Congressional Budget Office, Joint Committee on Taxation, Treasury, and actuarial analysis.
+    </div>
+  </main>
+
+  <footer>
+    The American Tax Reform & Fiscal Responsibility Plan · Proposed policy framework · December 2026
+  </footer>
+</body>
+</html>
